@@ -1,0 +1,6 @@
+build/
+out/
+vcpkg_installed/
+.vscode/settings.json
+*.o
+*.obj
